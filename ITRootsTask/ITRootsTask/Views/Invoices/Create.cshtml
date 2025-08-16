@@ -1,0 +1,71 @@
+@model ITRootsTask.Models.Invoice
+@using ITRootsTask.Resources
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Model.Id == 0 ? Localizer["CreateInvoice"] : Localizer["EditInvoice"];
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4">@ViewData["Title"]</h2>
+    <form asp-action="@(Model.Id == 0 ? "Create" : "Edit")" method="post" class="border rounded p-4 shadow">
+        @if (Model.Id != 0)
+        {
+            <input type="hidden" asp-for="Id" />
+        }
+        <div id="invoice-items">
+            <table class="table table-custom">
+                <thead>
+                    <tr>
+                        <th>@Localizer["Product"]</th>
+                        <th>@Localizer["Quantity"]</th>
+                        <th>@Localizer["UnitPrice"]</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                @for (int i = 0; i < Model.InvoiceItems.Count; i++)
+                {
+                    <tr>
+                        <td>
+                            <input asp-for="@Model.InvoiceItems[i].ProductName" class="form-control" />
+                        </td>
+                        <td>
+                                <input asp-for="@Model.InvoiceItems[i].Quantity" class="form-control" type="number" min="1" />
+                        </td>
+                        <td>
+                                <input asp-for="@Model.InvoiceItems[i].UnitPrice" class="form-control" type="number" step="0.01" min="0" />
+                        </td>
+                        <td>
+                            <button type="button" class="btn btn-danger btn-sm rounded-pill" onclick="removeRow(this)">Remove</button>
+                        </td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+            <button type="button" class="btn btn-custom rounded-pill" onclick="addRow()">Add Row</button>
+        </div>
+        <div class="mt-4">
+            <button type="submit" class="btn btn-custom w-100">@Localizer["Save"]</button>
+        </div>
+    </form>
+</div>
+@section Scripts {
+    <script>
+        function addRow() {
+            var table = document.querySelector("#invoice-items tbody");
+            var row = document.createElement("tr");
+            row.innerHTML = `
+                <td><input name="Items[${table.rows.length}].ProductName" class="form-control" /></td>
+                <td><input name="Items[${table.rows.length}].Quantity" class="form-control" type="number" min="1" /></td>
+                <td><input name="Items[${table.rows.length}].UnitPrice" class="form-control" type="number" step="0.01" min="0" /></td>
+                <td><button type="button" class="btn btn-danger btn-sm rounded-pill" onclick="removeRow(this)">Remove</button></td>
+            `;
+            table.appendChild(row);
+        }
+        function removeRow(btn) {
+            btn.closest("tr").remove();
+        }
+    </script>
+}

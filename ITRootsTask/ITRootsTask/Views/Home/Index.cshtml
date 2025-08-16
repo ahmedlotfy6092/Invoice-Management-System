@@ -1,0 +1,113 @@
+﻿@using ITRootsTask.Resources
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <!-- Welcome Section -->
+        <div class="col-12 mb-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-body p-4">
+                    <h1 class="text-center mb-4">@Localizer["Welcome To ITROOTS"]</h1>
+                    <p class="text-center lead">@Localizer["we think globally"]</p>
+                    
+                    <!-- Action Buttons -->
+                    <div class="d-flex justify-content-center gap-3 mt-4">
+                        <a asp-controller="Account" asp-action="Register" class="btn btn-custom btn-lg">
+                            <i class="bi bi-person-plus"></i> @Localizer["Register"]
+                        </a>
+                        <a asp-controller="Account" asp-action="Login" class="btn btn-custom btn-lg">
+                            <i class="bi bi-box-arrow-in-right"></i> @Localizer["Login"]
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="col-12">
+            <div class="row g-4">
+                <!-- Feature Card 1 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="card-body p-4">
+                            <div class="text-center mb-3">
+                                <i class="bi bi-receipt fs-1 text-primary"></i>
+                            </div>
+                            <h3 class="text-center mb-3">@Localizer["ManageInvoices"]</h3>
+                            <p class="text-center text-muted">@Localizer["InvoicesDescription"]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Card 2 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="card-body p-4">
+                            <div class="text-center mb-3">
+                                <i class="bi bi-graph-up fs-1 text-success"></i>
+                            </div>
+                            <h3 class="text-center mb-3">@Localizer["TrackProgress"]</h3>
+                            <p class="text-center text-muted">@Localizer["ProgressDescription"]</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature Card 3 -->
+                <div class="col-md-4">
+                    <div class="card shadow-sm border-0 h-100">
+                        <div class="card-body p-4">
+                            <div class="text-center mb-3">
+                                <i class="bi bi-shield-check fs-1 text-info"></i>
+                            </div>
+                            <h3 class="text-center mb-3">@Localizer["SecureSystem"]</h3>
+                            <p class="text-center text-muted">@Localizer["SecurityDescription"]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .btn-custom {
+        background: linear-gradient(90deg, #ff6f61 60%, #ffb347 100%);
+        color: #fff;
+        border: none;
+        border-radius: 2rem;
+        font-weight: 600;
+        box-shadow: 0 2px 6px rgba(255,111,97,0.15);
+        transition: background 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-custom:hover, .btn-custom:focus {
+        background: linear-gradient(90deg, #ffb347 60%, #ff6f61 100%);
+        color: #fff;
+        box-shadow: 0 4px 12px rgba(255,111,97,0.25);
+    }
+
+    .card {
+        transition: transform 0.2s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .text-primary {
+        color: #ff6f61 !important;
+    }
+
+    .text-success {
+        color: #ffb347 !important;
+    }
+
+    .text-info {
+        color: #6f9cff !important;
+    }
+</style>

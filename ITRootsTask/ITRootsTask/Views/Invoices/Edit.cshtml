@@ -1,0 +1,63 @@
+@model ITRootsTask.Models.Invoice
+@{
+    ViewData["Title"] = "Edit Invoice";
+}
+<div class="container mt-5">
+    <h2 class="mb-4">Edit Invoice</h2>
+    <form asp-action="Edit" asp-route-id="@Model.Id" method="post" class="border rounded p-4 shadow">
+        <input type="hidden" asp-for="Id" />
+        <div id="invoice-items">
+            <table class="table table-custom">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Quantity</th>
+                        <th>Unit Price</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                @for (int i = 0; i < Model.InvoiceItems.Count; i++)
+                {
+                    <tr>
+                        <td>
+                            <input asp-for="@Model.InvoiceItems[i].ProductName" class="form-control" />
+                        </td>
+                        <td>
+                            <input asp-for="@Model.InvoiceItems[i].Quantity" class="form-control" type="number" min="1" />
+                        </td>
+                        <td>
+                            <input asp-for="@Model.InvoiceItems[i].UnitPrice" class="form-control" type="number" step="0.01" min="0" />
+                        </td>
+                        <td>
+                            <button type="button" class="btn btn-danger btn-sm rounded-pill" onclick="removeRow(this)">Remove</button>
+                        </td>
+                    </tr>
+                }
+                </tbody>
+            </table>
+            <button type="button" class="btn btn-custom rounded-pill" onclick="addRow()">Add Row</button>
+        </div>
+        <div class="mt-4">
+            <button type="submit" class="btn btn-custom w-100">Save Changes</button>
+        </div>
+    </form>
+</div>
+@section Scripts {
+    <script>
+        function addRow() {
+            var table = document.querySelector("#invoice-items tbody");
+            var row = document.createElement("tr");
+            row.innerHTML = `
+                <td><input name="InvoiceItems[${table.rows.length}].ProductName" class="form-control" /></td>
+                <td><input name="InvoiceItems[${table.rows.length}].Quantity" class="form-control" type="number" min="1" /></td>
+                <td><input name="InvoiceItems[${table.rows.length}].UnitPrice" class="form-control" type="number" step="0.01" min="0" /></td>
+                <td><button type="button" class="btn btn-danger btn-sm rounded-pill" onclick="removeRow(this)">Remove</button></td>
+            `;
+            table.appendChild(row);
+        }
+        function removeRow(btn) {
+            btn.closest("tr").remove();
+        }
+    </script>
+}

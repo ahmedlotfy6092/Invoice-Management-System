@@ -1,0 +1,20 @@
+@model ITRootsTask.Models.Invoice
+@{
+    ViewData["Title"] = "Delete Invoice";
+}
+<div class="container mt-5">
+    <h2>Delete Invoice</h2>
+    <div class="alert alert-warning">
+        Are you sure you want to delete invoice #@Model.Id?
+    </div>
+    <form asp-action="DeleteConfirmed" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger rounded-pill">Delete</button>
+        <a asp-action="Index" class="btn btn-secondary rounded-pill">Cancel</a>
+    </form>
+</div>
+<li class="nav-item">
+    <a class="nav-link" asp-controller="Invoices" asp-action="Index">
+        <i class="bi bi-receipt"></i> Invoices
+    </a>
+</li>

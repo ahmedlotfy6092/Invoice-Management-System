@@ -1,0 +1,14 @@
+@using ITRootsTask.Resources
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["AccessDenied"];
+}
+
+<div class="container mt-5">
+    <div class="alert alert-danger">
+        <h4>@Localizer["AccessDenied"]</h4>
+        <p>@Localizer["AccessDeniedMessage"]</p>
+    </div>
+</div>

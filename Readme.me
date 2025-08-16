@@ -1,0 +1,89 @@
+# ITRootsTask - Invoice Management System
+
+A bilingual (Arabic/English) invoice management system built with ASP.NET Core MVC, featuring user authentication, email verification, and invoice CRUD operations.
+
+## Features
+
+- 🌐 Bilingual Support (Arabic/English)
+- 🔐 User Authentication & Authorization
+- ✉️ Email Verification
+- 📋 Invoice Management
+- 🤖 Google reCAPTCHA Integration
+- 🎨 Responsive Design with Bootstrap
+- 🔄 RTL/LTR Layout Support
+
+## Technologies
+
+- ASP.NET Core MVC 8.0
+- Entity Framework Core
+- MS SQL Server
+- Bootstrap 5
+- SweetAlert2
+- jQuery
+
+## Prerequisites
+
+- .NET 8.0 SDK
+- SQL Server
+- Visual Studio 2022 or later
+- SMTP Server for Email (can use Gmail)
+
+## Setup Instructions
+
+1. **git clone https://github.com/ahmedlotfy6092/Invoice-Management-System.git**
+
+
+2. **Database Setup**
+   - Update connection string in `appsettings.json`
+   - Run the provided SQL script to create database
+
+   ({ "ConnectionStrings": { "DefaultConnection": "your-connection-string" }, "GoogleReCaptcha": { "SiteKey": "your-site-key", "SecretKey": "your-secret-key" }, "Smtp": { "Host": "smtp.gmail.com", "Port": 587, "Username": "your-email", "Password": "your-app-password" } })
+
+3. **Configuration**
+   Update `appsettings.json`:
+
+
+4. **Run the Application**
+
+
+
+
+## Features in Detail
+
+### User Management
+- Registration with email verification
+- Login with reCAPTCHA
+- User profile management
+
+### Invoice Management
+- Create new invoices
+- View invoice list
+- Edit existing invoices
+- Delete invoices with confirmation
+
+### Localization
+- Full support for English and Arabic
+- RTL layout for Arabic
+- Localized content and messages
+
+## Project Structure
+
+
+ITRootsTask/ ├── Controllers/ ├── Models/ ├── ViewModels/ ├── Views/ ├── Services/ ├── Repositories/ ├── Resources/ └── Helpers/
+
+
+
+## Configuration Requirements
+
+1. **Database Connection**
+   - SQL Server connection string
+
+2. **Google reCAPTCHA**
+   - Site Key
+   - Secret Key
+
+3. **SMTP Settings**
+   - Host
+   - Port
+   - Username
+   - Password

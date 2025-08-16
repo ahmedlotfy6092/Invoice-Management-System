@@ -1,0 +1,65 @@
+@model IEnumerable<ITRootsTask.Models.Invoice>
+@using ITRootsTask.Resources
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["Invoices"];
+}
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>@Localizer["Invoices"]</h2>
+        <a class="btn btn-custom" asp-action="Create">@Localizer["CreateInvoice"]</a>
+    </div>
+    <table class="table table-custom">
+        <thead>
+            <tr>
+                <th>@Localizer["InvoiceId"]</th>
+                <th>@Localizer["TotalAmount"]</th>
+                <th>@Localizer["Date"]</th>
+                <th>@Localizer["Actions"]</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var invoice in Model)
+            {
+                <tr>
+                    <td>@invoice.Id</td>
+                    <td>@invoice.TotalAmount?.ToString("C")</td>
+                    <td>@invoice.InvoiceDate?.ToString("yyyy-MM-dd")</td>
+                    <td>
+                        <a class="btn btn-custom btn-sm" asp-action="Edit" asp-route-id="@invoice.Id">@Localizer["Edit"]</a>
+                        <button type="button" class="btn btn-danger btn-sm rounded-pill" onclick="confirmDelete(@invoice.Id)">Delete</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<form id="deleteForm" method="post" style="display:none;">
+    @Html.AntiForgeryToken()
+</form>
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        function confirmDelete(id) {
+            Swal.fire({
+                title: 'Are you sure?',
+                text: 'You will not be able to recover this invoice!',
+                icon: 'warning',
+                showCancelButton: true,
+                confirmButtonColor: '#d33',
+                cancelButtonColor: '#3085d6',
+                confirmButtonText: 'Yes, delete it!'
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    var form = document.getElementById('deleteForm');
+                    form.action = '/Invoices/Delete/' + id;
+                    form.submit();
+                }
+            });
+        }
+    </script>
+}
