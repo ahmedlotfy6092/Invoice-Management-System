@@ -13,7 +13,7 @@
             <div class="card shadow-sm border-0">
                 <div class="card-body p-4">
 
-                    <h3 class="text-center mb-4">@Localizer["SignInHeader"]</h3>
+                    <h3 class="text-center mb-4">@Localizer["Sign In"]</h3>
 
                     @if (!ViewData.ModelState.IsValid)
                     {
@@ -43,7 +43,7 @@
                             <div class="g-recaptcha" data-sitekey="6LfKgnYrAAAAAP-Hhky4Srob-sPI7Apx9tnK73u5"></div>
                         </div>
 
-                        <div class="d-flex justify-content-between gap-2">
+                        <div class="d-flex justify-content-between gap-2 mt-3">
                             <button type="submit" class="btn btn-custom w-100">@Localizer["SignIn"]</button>
                             <a class="btn btn-custom w-100" asp-controller="Account" asp-action="Register">@Localizer["Register"]</a>
                         </div>
@@ -56,21 +56,7 @@
     </div>
 </div>
 
-<table class="table table-custom">
-    <thead>
-        <tr>
-            <th>Header 1</th>
-            <th>Header 2</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Row 1 Col 1</td>
-            <td>Row 1 Col 2</td>
-        </tr>
-        <!-- More rows -->
-    </tbody>
-</table>
+
 
 @section Scripts {
     <partial name="_ValidationScriptsPartial" />

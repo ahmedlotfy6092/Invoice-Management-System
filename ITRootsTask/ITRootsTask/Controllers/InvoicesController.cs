@@ -4,7 +4,6 @@ using ITRootsTask.Services;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
-namespace ITRootsTask.Controllers;
 
 [Authorize] //(Policy = "VerifiedUser")
 public class InvoicesController : Controller
