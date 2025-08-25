@@ -3,12 +3,52 @@
   "WorkspaceRootPath": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\resources\\sharedresource.ar.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\resources\\sharedresource.ar.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\resources\\sharedresource.en.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\resources\\sharedresource.en.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\views\\invoices\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\views\\invoices\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\sharedresource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\sharedresource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\views\\invoices\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\views\\invoices\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\views\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\itrootstask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|solutionrelative:itrootstask\\itrootstask.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CE5B16AF-A1CD-4719-8247-E08F1A9B6BBD}|ITRootsTask\\ITRootsTask.csproj|s:\\itroots\\itroots\\itrootstask\\itrootstask\\controllers\\invoicescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -31,37 +71,158 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Account\\Register.cshtml",
-              "RelativeDocumentMoniker": "ITRootsTask\\Views\\Account\\Register.cshtml",
-              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Account\\Register.cshtml",
-              "RelativeToolTip": "ITRootsTask\\Views\\Account\\Register.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-17T23:10:12.541Z",
+              "Title": "SharedResource.ar.resx",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Resources\\SharedResource.ar.resx",
+              "RelativeDocumentMoniker": "ITRootsTask\\Resources\\SharedResource.ar.resx",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Resources\\SharedResource.ar.resx",
+              "RelativeToolTip": "ITRootsTask\\Resources\\SharedResource.ar.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-25T22:57:04.102Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "SharedResource.en.resx",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Resources\\SharedResource.en.resx",
+              "RelativeDocumentMoniker": "ITRootsTask\\Resources\\SharedResource.en.resx",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Resources\\SharedResource.en.resx",
+              "RelativeToolTip": "ITRootsTask\\Resources\\SharedResource.en.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-25T22:57:02.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Invoices\\Index.cshtml",
+              "RelativeDocumentMoniker": "ITRootsTask\\Views\\Invoices\\Index.cshtml",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Invoices\\Index.cshtml",
+              "RelativeToolTip": "ITRootsTask\\Views\\Invoices\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwBAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T22:38:00.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ITRootsTask\\Views\\Home\\Index.cshtml",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ITRootsTask\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T22:37:48.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Invoices\\Create.cshtml",
+              "RelativeDocumentMoniker": "ITRootsTask\\Views\\Invoices\\Create.cshtml",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Invoices\\Create.cshtml",
+              "RelativeToolTip": "ITRootsTask\\Views\\Invoices\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T22:37:34.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "ITRootsTask\\Views\\Account\\AccessDenied.cshtml",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "ITRootsTask\\Views\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T22:37:29.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "ITRootsTask\\Views\\Account\\Login.cshtml",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "ITRootsTask\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T22:37:21.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ITRootsTask.csproj",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\ITRootsTask.csproj",
+              "RelativeDocumentMoniker": "ITRootsTask\\ITRootsTask.csproj",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\ITRootsTask.csproj",
+              "RelativeToolTip": "ITRootsTask\\ITRootsTask.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-25T22:34:47.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SharedResource.cs",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\SharedResource.cs",
+              "RelativeDocumentMoniker": "ITRootsTask\\SharedResource.cs",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\SharedResource.cs",
+              "RelativeToolTip": "ITRootsTask\\SharedResource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T13:34:04.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Program.cs",
+              "RelativeDocumentMoniker": "ITRootsTask\\Program.cs",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Program.cs",
+              "RelativeToolTip": "ITRootsTask\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAqwAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-18T12:59:32.647Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "ITRootsTask\\Views\\Account\\Register.cshtml",
+              "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "ITRootsTask\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-17T23:10:12.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "ITRootsTask\\Views\\Shared\\_Layout.cshtml",
               "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "ITRootsTask\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2025-08-17T23:09:05.745Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 12,
               "Title": "InvoicesController.cs",
               "DocumentMoniker": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Controllers\\InvoicesController.cs",
               "RelativeDocumentMoniker": "ITRootsTask\\Controllers\\InvoicesController.cs",
               "ToolTip": "S:\\ITRoots\\ITROOTs\\ITRootsTask\\ITRootsTask\\Controllers\\InvoicesController.cs",
               "RelativeToolTip": "ITRootsTask\\Controllers\\InvoicesController.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAowBgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-17T22:52:15.81Z"
             }

@@ -1,6 +1,7 @@
-namespace ITRootsTask.Resources
+﻿namespace ITRootsTask
 {
     public class SharedResource
     {
+
     }
 }

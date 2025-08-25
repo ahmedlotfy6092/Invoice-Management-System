@@ -8,7 +8,6 @@ using Microsoft.AspNetCore.Localization;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Options;
 using System.Globalization;
-using ITRootsTask.Resources;
 using Microsoft.Extensions.Localization;
 
 namespace ITRootsTask

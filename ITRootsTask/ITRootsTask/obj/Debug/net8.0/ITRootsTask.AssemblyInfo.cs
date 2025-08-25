@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ITRootsTask")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e74c00598d5689bb66e299c1909a6e060f44966f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+629dfcacd86a74395ab0037b828dd4fd8bc32677")]
 [assembly: System.Reflection.AssemblyProductAttribute("ITRootsTask")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ITRootsTask")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

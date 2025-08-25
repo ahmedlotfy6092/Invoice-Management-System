@@ -17,13 +17,5 @@
   </ItemGroup>
 
   <!-- Add this section for resource files -->
-  <ItemGroup>
-    <EmbeddedResource Update="Resources\SharedResource.ar.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
-    </EmbeddedResource>
-    <EmbeddedResource Update="Resources\SharedResource.en.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
-    </EmbeddedResource>
-  </ItemGroup>
 
 </Project>

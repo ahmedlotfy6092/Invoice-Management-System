@@ -177,4 +177,16 @@
   <data name="Actions" xml:space="preserve">
     <value>العمليات</value>
   </data>
+  <data name="InvoiceId" xml:space="preserve">
+    <value>رقم الفاتورة</value>
+  </data>
+  <data name="AddRow" xml:space="preserve">
+    <value>اضافة صف</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
 </root>

@@ -161,7 +161,6 @@ S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\ITRootsTask.runtimec
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\ITRootsTask.dll
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\ITRootsTask.pdb
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\ar\ITRootsTask.resources.dll
-S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\en\ITRootsTask.resources.dll
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\Azure.Core.dll
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\Azure.Identity.dll
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\Humanizer.dll
@@ -276,7 +275,6 @@ S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\runtimes\win\lib\net
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.csproj.AssemblyReference.cache
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\rpswa.dswa.cache.json
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.Resources.SharedResource.ar.resources
-S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.Resources.SharedResource.en.resources
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.csproj.GenerateResource.cache
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.GeneratedMSBuildEditorConfig.editorconfig
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.AssemblyInfoInputs.cache
@@ -287,7 +285,6 @@ S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.RazorAss
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.RazorAssemblyInfo.cs
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.sourcelink.json
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ar\ITRootsTask.resources.dll
-S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\en\ITRootsTask.resources.dll
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\rjimswa.dswa.cache.json
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
@@ -305,3 +302,6 @@ S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\refint\ITRootsTask.d
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.pdb
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.genruntimeconfig.cache
 S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ref\ITRootsTask.dll
+S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\ITRootsTask.Resources.SharedResource.en.resources
+S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\bin\Debug\net8.0\en\ITRootsTask.resources.dll
+S:\ITRoots\ITROOTs\ITRootsTask\ITRootsTask\obj\Debug\net8.0\en\ITRootsTask.resources.dll
